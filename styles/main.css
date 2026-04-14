@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap");
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+    margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+body {
+    /* 4. Increase line-height */
+    line-height: 1.5;
+    /* 5. Improve text rendering */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root,
+#__next {
+    isolation: isolate;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    background-color: black;
+    width: 30vw;
+    height: 30vh;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.output {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: whitesmoke;
+    border-radius: 15px;
+}
+
+.output__min {
+    width: 40%;
+    height: 80%;
+    background-color: black;
+    border-radius: 25px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.output__min span {
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    /*font-family: "Pixelify Sans", sans-serif;*/
+}
+
+.output__sec {
+    width: 40%;
+    height: 80%;
+    background-color: black;
+    border-radius: 25px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.output__sec span {
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    /*font-family: "Pixelify Sans", sans-serif;*/
+}
+
+.output__span {
+    font-weight: 700;
+    font-size: 70px;
+}
+
+.main__btn-list {
+    height: 90%;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.btn {
+    height: 30%;
+    width: 90%;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    transition: 0.4s;
+    /*font-family: "Pixelify Sans", sans-serif;*/
+}
+
+.btn:hover {
+    background-color: black;
+    color: white;
+}
+
+.main__btn-list__run-stop:hover {
+    background-color: black;
+    color: white;
+}
+
+.main__btn-list__run-stop {
+    height: 30%;
+    width: 90%;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    transition: 0.4s;
+    font-weight: 400;
+    font-size: 10px;
+    /*font-family: "Pixelify Sans", sans-serif;*/
+}
+
+/*# sourceMappingURL=main.css.map */
